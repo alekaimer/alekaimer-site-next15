@@ -6,7 +6,7 @@ const DATA = {
   data: {
     attributes: {
       title: "Alexandre Kaimer",
-      description: `Oi, tudo bem? Pode me chamar de Alê.🙂\n\rSou engenheiro de software com foco em plataformas de e-commerce. Também atuo como músico e produtor musical sempre que posso. ♬♪.\n\rAcredito que em qualquer atuação sempre buscamos ir além da técnica. Aprecio o lado artístico de ambas as áreas e isso sempre me incentiva a aprender, buscando a cada passo mais aprendizado, conhecimento e suas diversas aplicações.\n\rBoas-vindas a ti!`,
+      description: `Oi, tudo bem? Pode me chamar de Alê.🙂\n\rSou engenheiro de software com foco em plataformas de e-commerce. Também atuo como músico e produtor musical sempre que posso. ♬♪.\n\rAcredito que em qualquer atuação sempre buscamos ir além da técnica. Aprecio o lado artístico de ambas as áreas e isso sempre me incentiva a aprender, buscando a cada passo mais aprendizado, conhecimento e suas diversas aplicações.\n\rBoas-vindas!`,
       socialLinks: [
         {
           social: "Github",
